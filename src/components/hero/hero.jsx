@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import './hero.css';
+import { NavLink } from 'react-router-dom';
 
 const Hero = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -98,10 +99,10 @@ const Hero = () => {
           </div>
           
           <div className="hero-cta">
-            <button className="btn-primary">
+            <NavLink to="/register" className="btn-primary">
               Start Your Wellness Journey
               <span className="btn-arrow">→</span>
-            </button>
+            </NavLink>
             <button className="btn-secondary">
               Learn More
             </button>
